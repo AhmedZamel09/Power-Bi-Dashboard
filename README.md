@@ -96,13 +96,3 @@ This dashboard aims to:
 
 ---
 
-## 🧮 Key Measures (DAX Examples)
-
-```DAX
-Total Jobs = COUNTROWS('Jobs')
-
-Median Yearly Salary = MEDIAN('Jobs'[yearly_salary])
-
-Median Hourly Salary = MEDIAN('Jobs'[hourly_salary])
-
-Average Rating = AVERAGE('Jobs'[rating])
